@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf9f6;
+  --bg-stone: #f2efe9;
+  --bg-card: #ffffff;
+  --text-primary: #121316;
+  --text-muted: #737680;
+  --accent-gold: #b89248;
+  --border-hairline: #e7e4dc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.hairline-border {
+  border-color: var(--border-hairline);
+}
+
+/* Minimalist Card */
+.minimal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  transition: all 0.3s ease;
+}
+
+.minimal-card:hover {
+  border-color: #d8d4c8;
+}
+
+/* Minimalist Buttons */
+.btn-minimal {
+  background: var(--text-primary);
+  color: #ffffff;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 0.85rem 2rem;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+}
+
+.btn-minimal:hover {
+  background: var(--accent-gold);
+  transform: translateY(-1px);
+}
+
+.btn-minimal-outline {
+  border: 1px solid var(--border-hairline);
+  color: var(--text-primary);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 0.85rem 2rem;
+  border-radius: 9999px;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-minimal-outline:hover {
+  border-color: var(--text-primary);
+  background: var(--text-primary);
+  color: #ffffff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #faf9f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #e2ded4;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+}
